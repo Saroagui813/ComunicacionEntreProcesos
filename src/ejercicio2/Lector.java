@@ -40,13 +40,13 @@ public class Lector {
         BufferedReader erroresEscritor = new BufferedReader(new InputStreamReader(escritor.getErrorStream()));
         String lineaError;
         while ((lineaError = erroresEscritor.readLine()) != null) {
-            System.err.println("Error de Escritor: " + lineaError);
+            System.err.println("Error del escritor: " + lineaError);
         }
         erroresEscritor.close();
         // Se espera a que el hijo termine y comprueba su código de salida que sea 0 que significa que terminó correctamente
         int codigoSalida = escritor.waitFor();
         if (codigoSalida != 0) {
-            System.out.println("Escritor ha terminado con error. Código de salida: " + codigoSalida);
+            System.out.println("El escritor ha terminado con error. Código de salida: " + codigoSalida);
         }
     }
 }

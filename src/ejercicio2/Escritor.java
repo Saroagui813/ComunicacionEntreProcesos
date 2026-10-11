@@ -5,7 +5,7 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 
 public class Escritor {
-    private static final int CANTIDAD_NUMEROS = 10;
+    private static final int CANTIDAD_NUM = 10;
     public static void main(String[] args) {
         try {
             //Leemos el texto y lo metemos dentro de una variable String y lo cerramos
@@ -15,7 +15,7 @@ public class Escritor {
             //Como queremos un número lo pasamos a int
             int num = Integer.parseInt(texto);
             //Imprimimos los 10 siguientes números
-            for (int i = num + 1; i <= num + CANTIDAD_NUMEROS; i++) {
+            for (int i = num + 1; i <= num + CANTIDAD_NUM; i++) {
                 System.out.println(i);
             }
         //Salta error al leer la entrada
